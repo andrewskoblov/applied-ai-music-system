@@ -1,0 +1,50 @@
+GENRE: pop
+Pop music is characterized by catchy melodies, verse-chorus structure, and broad mainstream appeal. It typically features high energy, danceable rhythms, and positive or emotional lyrical themes. Artists like Taylor Swift, Dua Lipa, and The Weeknd represent modern pop. Listeners often enjoy pop for its accessibility and emotional resonance. Similar genres: indie pop, synth-pop, dance-pop.
+
+GENRE: rock
+Rock music emphasizes electric guitar, bass, and drums with a strong backbeat. It ranges from classic rock's melodic focus to hard rock's power chords to alternative rock's experimental edge. Listeners are drawn to rock's energy and emotional intensity. Similar genres: metal, indie rock, grunge.
+
+GENRE: metal
+Metal is defined by distorted guitars, fast tempos, and technically demanding musicianship. Sub-genres include thrash, doom, death, and black metal. It delivers extreme intensity and complexity. Listeners value the raw power and technical precision. Similar genres: rock, hardcore, metalcore.
+
+GENRE: jazz
+Jazz features improvisation, swing rhythms, complex chord progressions, and interaction between musicians. It conveys sophistication and emotional depth. Sub-genres include bebop, cool jazz, fusion, and smooth jazz. Listeners enjoy the spontaneity and musicianship. Similar genres: blues, soul, R&B.
+
+GENRE: lofi
+Lo-fi (low fidelity) hip-hop features mellow beats, vinyl crackle, soft samples, and a cozy aesthetic. It's widely used for studying, relaxing, or background listening. The imperfect sound quality is intentional and warm. Similar genres: ambient, chill-hop, trip-hop.
+
+GENRE: hip-hop
+Hip-hop is built on rhythm, rhyme, sampling, and beats. It values lyricism, flow, and cultural storytelling. Energy ranges from introspective and smooth to aggressive and high-tempo. Sub-genres include trap, boom bap, conscious rap, and drill. Similar genres: R&B, lofi, electronic.
+
+GENRE: folk
+Folk music uses acoustic instruments, storytelling lyrics, and simple arrangements. It's rooted in tradition and emotional honesty. Folk tends toward lower energy and high acousticness. Artists like Bob Dylan and Phoebe Bridgers represent the genre's range. Similar genres: country, singer-songwriter, indie folk.
+
+GENRE: indie pop
+Indie pop blends pop structures with independent, often introspective or experimental sensibilities. It features jangly guitars, layered vocals, and thoughtful lyrics. Energy varies widely. Similar genres: pop, folk, alternative.
+
+GENRE: ambient
+Ambient music prioritizes atmosphere over melody or rhythm. It features slow tempos, evolving textures, and minimal percussion. Common for meditation, sleep, and focus. Artists like Brian Eno defined the genre. Similar genres: lofi, new age, drone.
+
+GENRE: r&b
+R&B (Rhythm and Blues) blends soulful vocals with groove-based production. Modern R&B incorporates hip-hop, pop, and electronic influences. It emphasizes emotion, sensuality, and vocal performance. Similar genres: soul, hip-hop, pop.
+
+GENRE: latin
+Latin music encompasses genres like salsa, reggaeton, cumbia, and bossa nova. It's characterized by syncopated rhythms, vibrant percussion, and often high danceability and positive energy. Similar genres: pop, hip-hop, tropical.
+
+GENRE: synthwave
+Synthwave draws from 1980s electronic music, featuring synthesizers, drum machines, and nostalgic retrofuturistic aesthetics. Energy is often mid-to-high with a cinematic feel. Similar genres: electronic, pop, ambient.
+
+MOOD: happy
+Happy music is characterized by major key tonality, upbeat tempos, and uplifting lyrical content. It evokes joy, optimism, and celebration. High valence scores typically indicate happy moods.
+
+MOOD: chill
+Chill music is relaxed but not necessarily sad. It features moderate-to-low energy, smooth textures, and a laid-back feel. Perfect for casual listening, studying, or winding down.
+
+MOOD: intense
+Intense music is high-energy, emotionally charged, and often aggressive or dramatic. It features fast tempos, heavy instrumentation, and strong dynamic contrasts.
+
+MOOD: relaxed
+Relaxed music is low-energy and soothing, with gentle instrumentation and a slow pace. It differs from chill in being more passive and less beat-driven.
+
+MOOD: moody
+Moody music evokes ambiguity, melancholy, or introspection. It may use minor keys, slow tempos, and lyrical themes of loss, longing, or complexity.
